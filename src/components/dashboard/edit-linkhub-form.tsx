@@ -83,7 +83,7 @@ export default function EditLinkHubForm({
       });
 
       if (!response.ok) {
-        throw new Error("Failed to update LinkHub");
+        throw new Error("Failed to update Linkz");
       }
 
       if (formData.slug !== linkHub.slug) {
@@ -99,12 +99,12 @@ export default function EditLinkHubForm({
         }
       }
 
-      toast.success("LinkHub updated successfully!");
+      toast.success("Linkz updated successfully!");
       onSuccess();
     } catch (error) {
-      console.error("Failed to update LinkHub:", error);
+      console.error("Failed to update Linkz:", error);
       toast.error(
-        error instanceof Error ? error.message : "Failed to update LinkHub"
+        error instanceof Error ? error.message : "Failed to update Linkz"
       );
     } finally {
       setLoading(false);
@@ -132,7 +132,7 @@ export default function EditLinkHubForm({
           name="name"
           value={formData.name}
           onChange={handleInputChange}
-          placeholder="My Awesome LinkHub"
+          placeholder="Meus Linkz"
           required
         />
       </div>
@@ -144,14 +144,14 @@ export default function EditLinkHubForm({
           name="bio"
           value={formData.bio}
           onChange={handleInputChange}
-          placeholder="Fale sobre este LinkHub..."
+          placeholder="Fale sobre este Linkz..."
           rows={3}
         />
       </div>
 
       <div className="space-y-2">
         <div className="flex items-center justify-between">
-          <Label htmlFor="slug">LinkHub URL</Label>
+          <Label htmlFor="slug">Linkz URL</Label>
           <Button
             type="button"
             variant="ghost"
@@ -173,9 +173,9 @@ export default function EditLinkHubForm({
               value={formData.slug}
               onChange={handleInputChange}
               onBlur={checkSlugAvailability}
-              placeholder="my-linkhub"
+              placeholder="my-linkz"
               pattern="[a-zA-Z0-9_-]+"
-              title="Only letters, numbers, hyphens, and underscores allowed"
+              title="Apenas letras, números, hífens e sublinhados são permitidos."
               required
               className="pr-8"
             />
@@ -214,7 +214,7 @@ export default function EditLinkHubForm({
               A Alterar...
             </>
           ) : (
-            "Alterar LinkHub"
+            "Alterar Linkz"
           )}
         </Button>
       </div>

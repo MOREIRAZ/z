@@ -22,9 +22,9 @@ const InteractiveDemo = () => {
 
   const demoFeatures = {
     design: {
-      title: "Personalização do LinkHub",
+      title: "Personalização do Linkz",
       description:
-        "Cria os teus LinkHubs fantásticos com ferramentas poderosas: temas personalizados, imagens de fundo, cores e muito mais.",
+        "Cria os teus Linkz fantásticos com ferramentas poderosas: temas personalizados, imagens de fundo, cores e muito mais.",
       preview: (
         <div className="space-y-4">
           <div className="flex space-x-2">
@@ -40,9 +40,9 @@ const InteractiveDemo = () => {
       ),
     },
     mobile: {
-      title: "Criar vários LinkHubs",
+      title: "Criar vários Linkz",
       description:
-        "Cria e gerência vários LinkHubs para servir diferentes propósitos ou públicos.",
+        "Cria e gerência vários Linkz para servir diferentes propósitos ou públicos.",
       preview: (
         <div className="flex justify-center">
           <div className="w-16 h-24 bg-gradient-to-b from-muted to-muted/50 rounded-lg border-2 border-muted-foreground/20 flex flex-col items-center justify-center">
@@ -94,7 +94,7 @@ const InteractiveDemo = () => {
             className="flex items-center rounded-full space-x-2"
           >
             <Link2Icon className="h-4 w-4" />
-            <span className="hidden sm:inline">Vários LinkHubs</span>
+            <span className="hidden sm:inline">Vários Linkz</span>
           </TabsTrigger>
           <TabsTrigger
             value="analytics"
@@ -132,9 +132,9 @@ const InteractiveDemo = () => {
 const linkhub = {
   id: "lhub_abc123",
   userId: "user_xyz789",
-  name: "SLATT MUSIC",
+  name: "Linkz",
   slug: "slatt",
-  bio: "Gravadora Independente",
+  bio: "Páginas de Links Personalizáveis",
   avatar: "/avatar.png", 
   theme: "modern",
   backgroundType: "gradient",
@@ -258,7 +258,7 @@ function HomePage() {
                 transition={{ duration: 0.8, delay: 0.3 }}
                 className="text-lg sm:text-xl lg:text-2xl text-muted-foreground mb-10 max-w-3xl mx-auto leading-relaxed"
               >
-                Cria um linkhub e personalizável para o teu publico alvo. 
+                Cria um Linkz e personalizável para o teu publico alvo. 
                 Partilha as tuas redes sociais, site, loja, vídeos, 
                 música e muito mais com apenas um link.
               </motion.p>
@@ -274,7 +274,7 @@ function HomePage() {
                     size="lg"
                     className="px-8 py-6 text-base md:text-lg font-semibold shadow-2xl hover:shadow-3xl transition-all duration-300 hover:scale-105 group"
                   >
-                    Cria o Teu LinkHub
+                    Cria o Teu Linkz
                     <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                   </Button>
                 </Link>
@@ -301,7 +301,7 @@ function HomePage() {
                   Vê Em Ação
                 </h2>
                 <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-                  Vê como o teu LinkHub vai aparecer para o teu público.
+                  Vê como o teu Linkz vai aparecer para o teu público.
                 </p>
               </div>
             </div>
@@ -317,7 +317,7 @@ function HomePage() {
                   <div className="flex-1 bg-background/50 rounded-md h-6 flex items-center px-3">
                     <Globe className="h-3 w-3 mr-2 text-muted-foreground" />
                     <span className="text-xs text-muted-foreground">
-                      slattmusic.pt/linkhub
+                      linkz.pt/nextup
                     </span>
                   </div>
                 </div>
@@ -362,7 +362,7 @@ function HomePage() {
                   size="lg"
                   className="px-10 py-6 text-lg font-semibold shadow-2xl hover:shadow-3xl transition-all duration-300 hover:scale-105 group"
                 >
-                  Cria Um LinkHub Agora Mesmo
+                  Cria Um Linkz Agora Mesmo
                   <Rocket className="ml-2 h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </Button>
               </Link>

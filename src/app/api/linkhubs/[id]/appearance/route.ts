@@ -37,7 +37,7 @@ export async function PATCH(
     });
 
     if (!existingHub) {
-      return NextResponse.json({ error: "LinkHub not found" }, { status: 404 });
+      return NextResponse.json({ error: "Linkz not found" }, { status: 404 });
     }
 
     const updatedHub = await prisma.linkHub.update({
@@ -69,7 +69,7 @@ export async function PATCH(
 
     return NextResponse.json(updatedHub);
   } catch (error) {
-    console.error("Failed to update LinkHub appearance:", error);
+    console.error("Failed to update Linkz appearance:", error);
     return NextResponse.json(
       { error: "Internal server error" },
       { status: 500 }
@@ -100,12 +100,12 @@ export async function GET(
     });
 
     if (!linkHub) {
-      return NextResponse.json({ error: "LinkHub not found" }, { status: 404 });
+      return NextResponse.json({ error: "Linkz not found" }, { status: 404 });
     }
 
     return NextResponse.json(linkHub);
   } catch (error) {
-    console.error("Failed to fetch LinkHub:", error);
+    console.error("Failed to fetch Linkz:", error);
     return NextResponse.json(
       { error: "Internal server error" },
       { status: 500 }

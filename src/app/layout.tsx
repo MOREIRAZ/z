@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "SLATT MUSIC - LinkHub",
+  title: "Linkz - Páginas de Links Personalizáveis",
   description:
     "Cria páginas de links personalizáveis ​para exibir todos os seus links importantes em um só local.",
 };

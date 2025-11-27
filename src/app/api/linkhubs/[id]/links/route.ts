@@ -51,7 +51,7 @@ export async function POST(
     });
 
     if (!linkHub) {
-      return NextResponse.json({ error: "LinkHub not found" }, { status: 404 });
+      return NextResponse.json({ error: "Linkz not found" }, { status: 404 });
     }
 
     const lastLink = await prisma.link.findFirst({

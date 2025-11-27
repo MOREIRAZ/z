@@ -22,7 +22,7 @@ export async function GET() {
 
     return NextResponse.json(linkHubs);
   } catch (error) {
-    console.error("Failed to fetch LinkHubs:", error);
+    console.error("Failed to fetch Linkz:", error);
     return NextResponse.json(
       { error: "Internal server error" },
       { status: 500 }

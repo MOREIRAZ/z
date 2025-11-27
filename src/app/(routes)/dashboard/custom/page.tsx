@@ -32,7 +32,7 @@ export default function CustomLinkHubsPage() {
         setCustomLinkHubs(data);
       }
     } catch (error) {
-      console.error("Failed to fetch custom LinkHubs:", error);
+      console.error("Failed to fetch custom Linkz:", error);
     } finally {
       setLoading(false);
     }
@@ -67,7 +67,7 @@ export default function CustomLinkHubsPage() {
     <div className="space-y-8 md:p-5">
       <div className="flex flex-col justify-between md:flex-row md:items-center items-start gap-4">
         <div>
-          <h1 className="text-xl font-bold">LinkHub Personalizado</h1>
+          <h1 className="text-xl font-bold">Linkz Personalizado</h1>
         </div>
 
         <Dialog open={isCreateModalOpen} onOpenChange={setIsCreateModalOpen}>
@@ -79,7 +79,7 @@ export default function CustomLinkHubsPage() {
           </DialogTrigger>
           <DialogContent>
             <DialogHeader>
-              <DialogTitle>Criar LinkHub Personalizado</DialogTitle>
+              <DialogTitle>Criar Linkz Personalizado</DialogTitle>
             </DialogHeader>
             <CreateCustomLinkHubForm onSuccess={handleCreateSuccess} />
           </DialogContent>
@@ -98,9 +98,9 @@ export default function CustomLinkHubsPage() {
         </div>
       ) : (
         <div className="glass rounded-2xl p-12 text-center">
-          <h3 className="text-lg font-medium mb-2">Ainda Não Existem LinkHubs Personalizados.</h3>
+          <h3 className="text-lg font-medium mb-2">Ainda Não Existem Linkz Personalizados.</h3>
           <p className="text-gray-600 mb-6">
-            Cria LinkHubs especializados para diferentes temas, projetos ou públicos.
+            Cria Linkz especializados para diferentes temas, projetos ou públicos.
           </p>
         </div>
       )}

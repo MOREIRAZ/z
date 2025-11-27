@@ -37,7 +37,7 @@ export async function POST(request: NextRequest) {
     const { linkHubId, title, url, description, icon, type } = body
 
     if (!linkHubId || !title || !url) {
-      return NextResponse.json({ error: "LinkHub ID, title, and URL are required" }, { status: 400 })
+      return NextResponse.json({ error: "Linkz ID, title, and URL are required" }, { status: 400 })
     }
 
     const linkHub = await prisma.linkHub.findFirst({
@@ -45,7 +45,7 @@ export async function POST(request: NextRequest) {
     })
 
     if (!linkHub) {
-      return NextResponse.json({ error: "LinkHub not found" }, { status: 404 })
+      return NextResponse.json({ error: "Linkz not found" }, { status: 404 })
     }
 
     const lastLink = await prisma.link.findFirst({

@@ -25,7 +25,7 @@ export async function GET() {
 
     return NextResponse.json(customHubs);
   } catch (error) {
-    console.error("Failed to fetch custom LinkHubs:", error);
+    console.error("Failed to fetch custom Linkz:", error);
     return NextResponse.json(
       { error: "Internal server error" },
       { status: 500 }
@@ -76,7 +76,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json(linkHub);
   } catch (error) {
-    console.error("Failed to create custom LinkHub:", error);
+    console.error("Failed to create custom Linkz:", error);
     return NextResponse.json(
       { error: "Internal server error" },
       { status: 500 }

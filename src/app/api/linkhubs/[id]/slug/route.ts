@@ -41,7 +41,7 @@ export async function PATCH(request: NextRequest, { params }: { params: Promise<
     })
 
     if (!existingHub) {
-      return NextResponse.json({ error: "LinkHub not found" }, { status: 404 })
+      return NextResponse.json({ error: "Linkz not found" }, { status: 404 })
     }
 
     const slugExists = await prisma.linkHub.findFirst({
@@ -65,7 +65,7 @@ export async function PATCH(request: NextRequest, { params }: { params: Promise<
 
     return NextResponse.json(updatedHub)
   } catch (error) {
-    console.error("Failed to update LinkHub slug:", error)
+    console.error("Failed to update Linkz slug:", error)
     return NextResponse.json({ error: "Internal server error" }, { status: 500 })
   }
 }

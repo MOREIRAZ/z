@@ -29,7 +29,7 @@ export async function PUT(
     });
 
     if (!linkHub) {
-      return NextResponse.json({ error: "LinkHub not found" }, { status: 404 });
+      return NextResponse.json({ error: "Linkz not found" }, { status: 404 });
     }
 
     await prisma.$transaction(

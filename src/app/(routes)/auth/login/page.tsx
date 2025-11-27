@@ -5,7 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "SLATT MUSIC - Login",
+  title: "Linkz - Login",
   description: "Faz login na tua conta.",
 };
 

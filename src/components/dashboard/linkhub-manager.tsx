@@ -81,7 +81,7 @@ export default function LinkHubManager({
         if (onupdate) onupdate();
       }
     } catch (error) {
-      console.error("Failed to refresh LinkHub:", error);
+      console.error("Failed to refresh Linkz:", error);
     }
   };
 
@@ -227,7 +227,7 @@ export default function LinkHubManager({
               onClick={() => setEditingLinkHub(true)}
             >
               <Settings className="w-4 h-4 mr-2" />
-              Editar LinkHub
+              Editar Linkz
             </Button>
 
             <Button variant="outline" size="sm" asChild>
@@ -431,7 +431,7 @@ export default function LinkHubManager({
             </div>
             <h4 className="text-lg font-medium mb-2">Ainda não tens links</h4>
             <p className="text-gray-500 mb-4">
-              Começa a construir o teu LinkHub{" "}
+              Começa a construir o teu Linkz{" "}
               {isPersonal ? "pessoal" : "customizado"} ao criar o teu
               primeiro link.
             </p>
@@ -460,7 +460,7 @@ export default function LinkHubManager({
       <Dialog open={editingLinkHub} onOpenChange={setEditingLinkHub}>
         <DialogContent className="max-w-md">
           <DialogHeader>
-            <DialogTitle>Editar LinkHub</DialogTitle>
+            <DialogTitle>Editar Linkz</DialogTitle>
           </DialogHeader>
 
           <EditLinkHubForm

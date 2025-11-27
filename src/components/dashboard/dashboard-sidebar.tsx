@@ -23,8 +23,8 @@ import Image from "next/image"; // <-- IMPORTANTE
 
 const navigation = [
   { name: "Dashboard", href: "/dashboard/settings", icon: Home },
-  { name: "LinkHub Pessoal", href: "/dashboard/links", icon: Plus },
-  { name: "LinkHub Personalizado", href: "/dashboard/custom", icon: Settings },
+  { name: "Linkz Pessoal", href: "/dashboard/links", icon: Plus },
+  { name: "Linkz Personalizado", href: "/dashboard/custom", icon: Settings },
   { name: "Design", href: "/dashboard/appearance", icon: Palette },
 ];
 
@@ -158,11 +158,11 @@ export const Logo = () => (
   <h1 className="text-xl text-center font-bold flex items-center gap-x-2">
     <Image
       src="/logo.png"
-      alt="Linkhub logo"
+      alt="Linkz logo"
       width={24}
       height={24}
       className="h-6 w-6"
     />
-    Linkhub
+    Linkz
   </h1>
 );

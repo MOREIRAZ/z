@@ -16,17 +16,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!linkHub) {
     return {
-      title: "LinkHub Not Found",
+      title: "Linkz Not Found",
     };
   }
 
   return {
-    title: `${linkHub.name} - LinkHub`,
-    description: linkHub.bio || `Check out ${linkHub.name}'s links on LinkHub`,
+    title: `${linkHub.name} - Linkz`,
+    description: linkHub.bio || `Check out ${linkHub.name}'s links on Linkz`,
     openGraph: {
-      title: `${linkHub.name} - LinkHub`,
+      title: `${linkHub.name} - Linkz`,
       description:
-        linkHub.bio || `Check out ${linkHub.name}'s links on LinkHub`,
+        linkHub.bio || `Check out ${linkHub.name}'s links on Linkz`,
       images: linkHub.avatar ? [linkHub.avatar] : [],
       type: "profile",
     },

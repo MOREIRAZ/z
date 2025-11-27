@@ -65,16 +65,16 @@ export default function CreateCustomLinkHubForm({
       });
 
       if (response.ok) {
-        toast.success("Custom LinkHub created successfully!");
+        toast.success("Custom Linkz created successfully!");
         onSuccess();
         setFormData({ name: "", slug: "", bio: "", theme: "default" });
       } else {
         const error = await response.json();
-        toast.error(error.error || "Failed to create LinkHub");
+        toast.error(error.error || "Failed to create Linkz");
       }
     } catch (error) {
-      console.error("Failed to create LinkHub:", error);
-      toast.error("Failed to create LinkHub");
+      console.error("Failed to create Linkz:", error);
+      toast.error("Failed to create Linkz");
     } finally {
       setLoading(false);
     }
@@ -96,7 +96,7 @@ export default function CreateCustomLinkHubForm({
       <div className="space-y-2">
         <Label htmlFor="slug">URL Slug *</Label>
         <div className="flex items-center space-x-2">
-          <span className="text-sm text-gray-500">slattmusic.pt/</span>
+          <span className="text-sm text-gray-500">linkz.pt/</span>
           <Input
             id="slug"
             value={formData.slug}

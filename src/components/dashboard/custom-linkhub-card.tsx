@@ -54,15 +54,15 @@ export default function CustomLinkHubCard({
       });
 
       if (response.ok) {
-        toast.success("LinkHub deleted successfully");
+        toast.success("Linkz deleted successfully");
         onUpdate();
       } else {
         const error = await response.json();
-        toast.error(error.error || "Failed to delete LinkHub");
+        toast.error(error.error || "Failed to delete Linkz");
       }
     } catch (error) {
-      console.error("Failed to delete LinkHub:", error);
-      toast.error("Failed to delete LinkHub");
+      console.error("Failed to delete Linkz:", error);
+      toast.error("Failed to delete Linkz");
     } finally {
       setIsDeleting(false);
     }
@@ -82,11 +82,11 @@ export default function CustomLinkHubCard({
         );
         onUpdate();
       } else {
-        toast.error("Failed to update LinkHub status");
+        toast.error("Failed to update Linkz status");
       }
     } catch (error) {
-      console.error("Failed to update LinkHub status:", error);
-      toast.error("Failed to update LinkHub status");
+      console.error("Failed to update Linkz status:", error);
+      toast.error("Failed to update Linkz status");
     }
   };
 
@@ -188,10 +188,10 @@ export default function CustomLinkHubCard({
 
                   <AlertDialogContent>
                     <AlertDialogHeader>
-                      <AlertDialogTitle>Eliminar LinkHub</AlertDialogTitle>
+                      <AlertDialogTitle>Eliminar Linkz</AlertDialogTitle>
                       <AlertDialogDescription>
-                        Tens a certeza que queres eliminar o LinkHub {linkHub.name}?  
-                        Esta ação eliminará permanentemente o LinkHub e todos os seus links.
+                        Tens a certeza que queres eliminar o Linkz {linkHub.name}?  
+                        Esta ação eliminará permanentemente o Linkz e todos os seus links.
                       </AlertDialogDescription>
                     </AlertDialogHeader>
 

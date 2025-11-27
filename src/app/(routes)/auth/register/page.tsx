@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "SLATT MUSIC - REGISTRAR",
+  title: "Linkz - Registrar",
   description: "Crie a tua conta e começa a construir sua presença digital.",
 };
 

@@ -33,8 +33,8 @@ export default function PublicProfile({
     if (navigator.share) {
       try {
         await navigator.share({
-          title: `${linkHub.name} - LinkHub`,
-          text: linkHub.bio || `Check out ${linkHub.name}'s links`,
+          title: `${linkHub.name} - Linkz`,
+          text: linkHub.bio || `Consulte os links de ${linkHub.name}`,
           url: window.location.href,
         });
       } catch (error) {
@@ -211,11 +211,11 @@ export default function PublicProfile({
         <div className="text-center">
           <p className="text-xs opacity-60" style={{ color: textColor }}>
             <a
-              href="https://slattmusic.pt/"
+              href="https://linkz.pt/"
               className="hover:opacity-80 underline font-semibold transition-opacity opacity-80"
               style={{ color: textColor }}
             >
-              SLATT MUSIC
+              Linkz
             </a>
           </p>
         </div>

@@ -78,7 +78,7 @@ export default function AppearanceCustomizer({
       if (response.ok) {
         const updatedLinkHub = await response.json();
         onUpdate(updatedLinkHub);
-        toast.success("Your LinkHub appearance has been saved.");
+        toast.success("Your Linkz appearance has been saved.");
       } else {
         throw new Error("Failed to update appearance");
       }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import {
   Select,
   SelectContent,
@@ -19,11 +19,26 @@ export default function AppearancePage() {
   const [selectedLinkHub, setSelectedLinkHub] = useState<LinkHub | null>(null);
   const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    fetchLinkHubs();
+  /**
+   * Fetch dos detalhes de um LinkHub específico
+   * (wrap com useCallback para evitar recriação da função)
+   */
+  const fetchLinkHubDetails = useCallback(async (id: string) => {
+    try {
+      const response = await fetch(`/api/linkhubs/${id}/appearance`);
+      if (response.ok) {
+        const detailedData = await response.json();
+        setSelectedLinkHub(detailedData);
+      }
+    } catch (error) {
+      console.error("Failed to fetch Linkz details:", error);
+    }
   }, []);
 
-  const fetchLinkHubs = async () => {
+  /**
+   * Fetch dos LinkHubs do utilizador
+   */
+  const fetchLinkHubs = useCallback(async () => {
     try {
       const response = await fetch("/api/linkhubs");
       if (response.ok) {
@@ -35,23 +50,22 @@ export default function AppearancePage() {
         }
       }
     } catch (error) {
-      console.error("Failed to fetch LinkHubs:", error);
+      console.error("Failed to fetch Linkz:", error);
     } finally {
       setLoading(false);
     }
-  };
+  }, [fetchLinkHubDetails]);
 
-  const fetchLinkHubDetails = async (id: string) => {
-    try {
-      const response = await fetch(`/api/linkhubs/${id}/appearance`);
-      if (response.ok) {
-        const detailedData = await response.json();
-        setSelectedLinkHub(detailedData);
-      }
-    } catch (error) {
-      console.error("Failed to fetch LinkHub details:", error);
-    }
-  };
+  /**
+   * Carregar LinkHubs ao entrar na página
+   */
+  useEffect(() => {
+    fetchLinkHubs();
+  }, [fetchLinkHubs]);
+
+  /* ---------------------------------------------
+     Handlers
+  --------------------------------------------- */
 
   const handleLinkHubChange = async (value: string) => {
     const linkHub = linkHubs.find((lh) => lh.id === value);
@@ -68,16 +82,17 @@ export default function AppearancePage() {
     );
   };
 
-  // ------------------------------------------------------------
-  // LOADING
-  // ------------------------------------------------------------
+  /* ---------------------------------------------
+     LOADING
+  --------------------------------------------- */
   if (loading) {
     return (
       <div className="space-y-8 p-6">
-        <div className="glass rounded-2xl ">
+        <div className="glass rounded-2xl">
           <Skeleton className="h-4 rounded-2xl w-48 mb-4" />
           <Skeleton className="h-10 w-full max-w-md rounded-2xl" />
         </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           <div className="space-y-6 col-span-2">
             <Skeleton className="h-64 w-full rounded-2xl" />
@@ -89,9 +104,9 @@ export default function AppearancePage() {
     );
   }
 
-  // ------------------------------------------------------------
-  // MAIN PAGE
-  // ------------------------------------------------------------
+  /* ---------------------------------------------
+     MAIN UI
+  --------------------------------------------- */
   return (
     <div className="space-y-8 md:p-5">
       <div>
@@ -101,7 +116,7 @@ export default function AppearancePage() {
       {/* SELECT LINKHUB */}
       <div className="glass rounded-2xl p-6">
         <h2 className="text-lg font-semibold mb-4">
-          Escolhe um LinkHub para personalizar.
+          Escolhe um Linkz para personalizar.
         </h2>
 
         <Select
@@ -109,15 +124,13 @@ export default function AppearancePage() {
           onValueChange={handleLinkHubChange}
         >
           <SelectTrigger className="w-full max-w-md">
-            <SelectValue placeholder="Seleciona um LinkHub para personalizar." />
+            <SelectValue placeholder="Seleciona um Linkz para personalizar." />
           </SelectTrigger>
 
           <SelectContent>
             {linkHubs.map((linkHub) => (
               <SelectItem key={linkHub.id} value={linkHub.id}>
                 <div className="flex items-center space-x-2">
-
-                  {/* FIX: next/image + fallback */}
                   <Image
                     src={linkHub.avatar || "/placeholder.svg"}
                     alt={linkHub.name}
@@ -139,7 +152,7 @@ export default function AppearancePage() {
         </Select>
       </div>
 
-      {/* MAIN CUSTOMIZER + PREVIEW */}
+      {/* CUSTOMIZER + PREVIEW */}
       {selectedLinkHub ? (
         <div className="flex flex-col 2xl:flex-row justify-center xl:justify-normal gap-8">
           <div className="xl:w-[65%]">

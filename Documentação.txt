@@ -36,3 +36,19 @@ npx prisma studio # Interface visual da base de dados
 Deploy
 
 Vercel (Vercel → Project → Settings → Environment Variables)
+
+
+Enviar as alterações para o GitHub
+
+1. Ver o que mudou
+No terminal, dentro da pasta do projeto: git status (Vai mostrar os ficheiros modificados.)
+
+2. Adicionar todas as alterações
+git add .
+
+3. Criar um commit
+Escreve uma mensagem curta explicando a alteração: git commit -m "Fix: UploadThing working + next.config updated"
+
+4. Enviar para o GitHub
+Se já tens o remote configurado (e tens), só fazer: git push
+Se aparecer para escolher a branch, normalmente é: git push origin main

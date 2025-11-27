@@ -24,14 +24,14 @@ export async function GET() {
 
     if (!personalHub) {
       return NextResponse.json(
-        { error: "Personal LinkHub not found" },
+        { error: "Personal Linkz not found" },
         { status: 404 }
       );
     }
 
     return NextResponse.json(personalHub);
   } catch (error) {
-    console.error("Failed to fetch personal LinkHub:", error);
+    console.error("Failed to fetch personal Linkz:", error);
     return NextResponse.json(
       { error: "Internal server error" },
       { status: 500 }

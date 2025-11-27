@@ -139,7 +139,7 @@ export default function AnalyticsOverview() {
           ))}
           {stats.stats.linkHubs.length === 0 && (
             <p className="text-gray-500 text-center py-4">
-              No LinkHubs created yet
+              Ainda não foi criado nenhum Linkz.
             </p>
           )}
         </div>

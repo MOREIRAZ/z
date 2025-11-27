@@ -79,8 +79,8 @@ export default function AccountSettings() {
                 <Label className="text-base font-medium">Estado da Conta</Label>
                 <p className="text-sm text-gray-500">
                   {isAccountActive
-                    ? "A tua conta e todos os LinkHubs estão ativos."
-                    : "A tua conta está desativada. Todos os LinkHubs estão ocultos."}
+                    ? "A tua conta e todos os Linkz estão ativos."
+                    : "A tua conta está desativada. Todos os Linkz estão ocultos."}
                 </p>
               </div>
             </div>

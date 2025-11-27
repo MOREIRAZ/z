@@ -28,7 +28,7 @@ export default function PersonalLinksPage() {
       }
       console.log("data fetched");
     } catch (error) {
-      console.error("Failed to fetch personal LinkHub:", error);
+      console.error("Failed to fetch personal Linkz:", error);
     } finally {
       setLoading(false);
     }
@@ -41,7 +41,7 @@ export default function PersonalLinksPage() {
   return (
     <div className="space-y-8 md:p-5">
       <div>
-        <h1 className="text-xl font-bold">LinkHub Pessoal</h1>
+        <h1 className="text-xl font-bold">Linkz Pessoal</h1>
       </div>
 
       {personalLinkHub ? (
@@ -60,13 +60,13 @@ export default function PersonalLinksPage() {
       ) : (
         <div className="glass rounded-2xl p-8 text-center">
           <h3 className="text-lg font-medium mb-2">
-            Cria o Teu LinkHub Pessoal
+            Cria o Teu Linkz Pessoal
           </h3>
           <p className="mb-4">
-            Começa por criar o teu perfil principal no LinkHub.
+            Começa por criar o teu perfil principal no Linkz.
           </p>
           <Button onClick={fetchPersonalLinkHub}>
-            Criar LinkHub Pessoal
+            Criar Linkz Pessoal
           </Button>
         </div>
       )}

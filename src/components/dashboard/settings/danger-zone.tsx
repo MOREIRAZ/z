@@ -78,7 +78,7 @@ export default function DangerZone() {
                 <AlertDialogDescription>
                   Isto eliminará permanentemente a tua conta e todos os dados associados, incluindo:
                   <ul className="list-disc list-inside mt-2 space-y-1">
-                    <li>Todos os LinkHubs e links</li>
+                    <li>Todos os Linkz e links</li>
                     <li>Dados analíticos</li>
                     <li>Informações do perfil</li>
                     <li>Configurações da Conta</li>
