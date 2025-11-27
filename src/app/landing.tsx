@@ -132,9 +132,9 @@ const InteractiveDemo = () => {
 const linkhub = {
   id: "lhub_abc123",
   userId: "user_xyz789",
-  name: "Linkz",
+  name: "SLATT MUSIC",
   slug: "slatt",
-  bio: "Páginas de Links Personalizáveis",
+  bio: "Gravadora Independente",
   avatar: "/avatar.png", 
   theme: "modern",
   backgroundType: "gradient",
@@ -317,7 +317,7 @@ function HomePage() {
                   <div className="flex-1 bg-background/50 rounded-md h-6 flex items-center px-3">
                     <Globe className="h-3 w-3 mr-2 text-muted-foreground" />
                     <span className="text-xs text-muted-foreground">
-                      linkz.pt/nextup
+                      linkz.pt/slattmusic
                     </span>
                   </div>
                 </div>
